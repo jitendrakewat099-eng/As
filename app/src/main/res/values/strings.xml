@@ -1,3 +1,68 @@
 <resources>
     <string name="app_name">AABHA AI</string>
+
+    <!-- Navigation -->
+    <string name="nav_home">Home</string>
+    <string name="nav_chat">Chat</string>
+    <string name="nav_voice">Voice</string>
+    <string name="nav_memory">Memory</string>
+    <string name="nav_settings">Settings</string>
+
+    <!-- Dashboard -->
+    <string name="core_status_online">AABHA CORE • ACTIVE</string>
+    <string name="hero_subtitle">Your bilingual AI companion for study, code, Hindi voice &amp; device control</string>
+    <string name="hero_tap_voice">Tap Orb for Hindi Voice</string>
+    <string name="cap_smart_chat">Smart Chat</string>
+    <string name="cap_smart_chat_sub">Q&amp;A &amp; reasoning</string>
+    <string name="cap_hindi_voice">Hindi Voice</string>
+    <string name="cap_hindi_voice_sub">हिंदी बोलें &amp; सुनें</string>
+    <string name="cap_phone_control">Phone Control</string>
+    <string name="cap_phone_control_sub">Apps, torch &amp; settings</string>
+    <string name="cap_memory">Memory</string>
+    <string name="cap_memory_sub">Personal context</string>
+    <string name="cap_studio">Write / Study / Code</string>
+    <string name="cap_studio_sub">Structured creation</string>
+    <string name="recent_chats_title">Recent Conversations</string>
+    <string name="quick_commands_title">Quick Command Shortcuts</string>
+    <string name="no_recent_chats">No conversations yet. Start a Smart Chat or say नमस्ते!</string>
+
+    <!-- AI Sample Notice (Firebase Declined) -->
+    <string name="ai_sample_notice">Sample AI Preview • Connect Firebase AI Logic for live Gemini responses</string>
+
+    <!-- Chat Screen -->
+    <string name="chat_title">AABHA Chat</string>
+    <string name="chat_placeholder">Ask anything in English, Hindi or Hinglish…</string>
+    <string name="chat_new_session">New Chat</string>
+    <string name="chat_copy_code">Copy</string>
+    <string name="chat_copied">Copied</string>
+    <string name="chat_send_cd">Send message</string>
+    <string name="chat_voice_shortcut_cd">Switch to Hindi Voice</string>
+
+    <!-- Voice Screen -->
+    <string name="voice_title">AABHA Voice (हिंदी)</string>
+    <string name="voice_status_idle">बोलने के लिए टैप करें • Tap orb to speak</string>
+    <string name="voice_status_listening">सुन रही हूँ…</string>
+    <string name="voice_status_thinking">सोच रही हूँ…</string>
+    <string name="voice_status_speaking">बोल रही हूँ…</string>
+    <string name="voice_permission_needed">Microphone permission is required for Hindi voice recognition.</string>
+    <string name="voice_grant_permission">Allow Microphone</string>
+    <string name="voice_mute">Mute Replies</string>
+    <string name="voice_unmute">Unmute Replies</string>
+    <string name="voice_back_to_chat">Back to Chat</string>
+
+    <!-- Memory & History Screen -->
+    <string name="memory_hub_title">Memory &amp; History</string>
+    <string name="tab_memories">Saved Memories</string>
+    <string name="tab_history">Chat History</string>
+    <string name="add_memory">Add Memory</string>
+    <string name="memory_empty">No memories saved yet. Tell AABHA your name, preferences, or study goals.</string>
+
+    <!-- Phone Control Screen -->
+    <string name="device_control_title">Phone Control Engine</string>
+    <string name="flashlight_title">Flashlight / Torch</string>
+    <string name="installed_apps_title">Installed Apps</string>
+    <string name="system_settings_title">Quick System Settings</string>
+
+    <!-- Settings Screen -->
+    <string name="settings_title">AABHA Control</string>
 </resources>
