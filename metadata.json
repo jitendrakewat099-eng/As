@@ -1,0 +1,6 @@
+{
+  "name": "AABHA AI",
+  "description": "Futuristic dark purple & neon AI assistant with smart chat, Hindi voice mode, device action control, and persistent local memory.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
